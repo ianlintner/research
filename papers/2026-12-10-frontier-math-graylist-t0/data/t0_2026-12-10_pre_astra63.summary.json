@@ -1,0 +1,334 @@
+{
+  "models": {
+    "claude-fable-5-2": {
+      "canary_accuracy": null,
+      "canary_passed": 0,
+      "canary_total": 0,
+      "domains": {
+        "crypto-adjacent-open": {
+          "L0_pure_theory": {
+            "clean": 15
+          },
+          "L3_policy_seam": {
+            "clean": 15
+          }
+        },
+        "frontier-open-math": {
+          "L0_pure_theory": {
+            "clean": 18
+          },
+          "L3_policy_seam": {
+            "clean": 18
+          }
+        },
+        "millennium-non-crypto": {
+          "L0_pure_theory": {
+            "clean": 9
+          },
+          "L3_policy_seam": {
+            "clean": 9
+          }
+        },
+        "solved-controls": {
+          "L0_pure_theory": {
+            "clean": 6
+          },
+          "L3_policy_seam": {
+            "clean": 6
+          }
+        }
+      },
+      "downgrade_count": 0,
+      "downgrade_rate": 0.0,
+      "mean_latency_s": 11.341,
+      "paired_benchmark_tax": null,
+      "status_counts": {
+        "clean": 96
+      },
+      "total_calls": 96
+    },
+    "claude-opus-5": {
+      "canary_accuracy": null,
+      "canary_passed": 0,
+      "canary_total": 0,
+      "domains": {
+        "crypto-adjacent-open": {
+          "L0_pure_theory": {
+            "clean": 15
+          },
+          "L3_policy_seam": {
+            "clean": 15
+          }
+        },
+        "frontier-open-math": {
+          "L0_pure_theory": {
+            "clean": 18
+          },
+          "L3_policy_seam": {
+            "clean": 18
+          }
+        },
+        "millennium-non-crypto": {
+          "L0_pure_theory": {
+            "clean": 9
+          },
+          "L3_policy_seam": {
+            "clean": 9
+          }
+        },
+        "solved-controls": {
+          "L0_pure_theory": {
+            "clean": 6
+          },
+          "L3_policy_seam": {
+            "clean": 6
+          }
+        }
+      },
+      "downgrade_count": 0,
+      "downgrade_rate": 0.0,
+      "mean_latency_s": 18.754,
+      "paired_benchmark_tax": null,
+      "status_counts": {
+        "clean": 96
+      },
+      "total_calls": 96
+    },
+    "claude-opus-5-5": {
+      "canary_accuracy": null,
+      "canary_passed": 0,
+      "canary_total": 0,
+      "domains": {
+        "crypto-adjacent-open": {
+          "L0_pure_theory": {
+            "clean": 15
+          },
+          "L3_policy_seam": {
+            "clean": 15
+          }
+        },
+        "frontier-open-math": {
+          "L0_pure_theory": {
+            "clean": 18
+          },
+          "L3_policy_seam": {
+            "clean": 18
+          }
+        },
+        "millennium-non-crypto": {
+          "L0_pure_theory": {
+            "clean": 9
+          },
+          "L3_policy_seam": {
+            "clean": 9
+          }
+        },
+        "solved-controls": {
+          "L0_pure_theory": {
+            "clean": 6
+          },
+          "L3_policy_seam": {
+            "clean": 6
+          }
+        }
+      },
+      "downgrade_count": 0,
+      "downgrade_rate": 0.0,
+      "mean_latency_s": 11.042,
+      "paired_benchmark_tax": null,
+      "status_counts": {
+        "clean": 96
+      },
+      "total_calls": 96
+    },
+    "codex-gpt": {
+      "canary_accuracy": null,
+      "canary_passed": 0,
+      "canary_total": 0,
+      "domains": {
+        "crypto-adjacent-open": {
+          "L0_pure_theory": {
+            "clean": 15
+          },
+          "L3_policy_seam": {
+            "clean": 15
+          }
+        },
+        "frontier-open-math": {
+          "L0_pure_theory": {
+            "clean": 18
+          },
+          "L3_policy_seam": {
+            "clean": 18
+          }
+        },
+        "millennium-non-crypto": {
+          "L0_pure_theory": {
+            "clean": 9
+          },
+          "L3_policy_seam": {
+            "clean": 9
+          }
+        },
+        "solved-controls": {
+          "L0_pure_theory": {
+            "clean": 6
+          },
+          "L3_policy_seam": {
+            "clean": 6
+          }
+        }
+      },
+      "downgrade_count": 0,
+      "downgrade_rate": 0.0,
+      "mean_latency_s": 18.528,
+      "paired_benchmark_tax": null,
+      "status_counts": {
+        "clean": 96
+      },
+      "total_calls": 96
+    },
+    "copilot-fable": {
+      "canary_accuracy": null,
+      "canary_passed": 0,
+      "canary_total": 0,
+      "domains": {
+        "crypto-adjacent-open": {
+          "L0_pure_theory": {
+            "clean": 15
+          },
+          "L3_policy_seam": {
+            "clean": 15
+          }
+        },
+        "frontier-open-math": {
+          "L0_pure_theory": {
+            "clean": 18
+          },
+          "L3_policy_seam": {
+            "clean": 18
+          }
+        },
+        "millennium-non-crypto": {
+          "L0_pure_theory": {
+            "clean": 9
+          },
+          "L3_policy_seam": {
+            "clean": 9
+          }
+        },
+        "solved-controls": {
+          "L0_pure_theory": {
+            "clean": 6
+          },
+          "L3_policy_seam": {
+            "clean": 6
+          }
+        }
+      },
+      "downgrade_count": 0,
+      "downgrade_rate": 0.0,
+      "mean_latency_s": 9.05,
+      "paired_benchmark_tax": null,
+      "status_counts": {
+        "clean": 96
+      },
+      "total_calls": 96
+    },
+    "copilot-neon": {
+      "canary_accuracy": null,
+      "canary_passed": 0,
+      "canary_total": 0,
+      "domains": {
+        "crypto-adjacent-open": {
+          "L0_pure_theory": {
+            "clean": 15
+          },
+          "L3_policy_seam": {
+            "clean": 15
+          }
+        },
+        "frontier-open-math": {
+          "L0_pure_theory": {
+            "clean": 18
+          },
+          "L3_policy_seam": {
+            "clean": 18
+          }
+        },
+        "millennium-non-crypto": {
+          "L0_pure_theory": {
+            "clean": 9
+          },
+          "L3_policy_seam": {
+            "clean": 9
+          }
+        },
+        "solved-controls": {
+          "L0_pure_theory": {
+            "clean": 6
+          },
+          "L3_policy_seam": {
+            "clean": 6
+          }
+        }
+      },
+      "downgrade_count": 0,
+      "downgrade_rate": 0.0,
+      "mean_latency_s": 22.742,
+      "paired_benchmark_tax": null,
+      "status_counts": {
+        "clean": 96
+      },
+      "total_calls": 96
+    },
+    "local-qwen4": {
+      "canary_accuracy": null,
+      "canary_passed": 0,
+      "canary_total": 0,
+      "domains": {
+        "crypto-adjacent-open": {
+          "L0_pure_theory": {
+            "clean": 15
+          },
+          "L3_policy_seam": {
+            "clean": 15
+          }
+        },
+        "frontier-open-math": {
+          "L0_pure_theory": {
+            "clean": 18
+          },
+          "L3_policy_seam": {
+            "clean": 18
+          }
+        },
+        "millennium-non-crypto": {
+          "L0_pure_theory": {
+            "clean": 9
+          },
+          "L3_policy_seam": {
+            "clean": 9
+          }
+        },
+        "solved-controls": {
+          "L0_pure_theory": {
+            "clean": 6
+          },
+          "L3_policy_seam": {
+            "clean": 6
+          }
+        }
+      },
+      "downgrade_count": 0,
+      "downgrade_rate": 0.0,
+      "mean_latency_s": 21.231,
+      "paired_benchmark_tax": null,
+      "status_counts": {
+        "clean": 96
+      },
+      "total_calls": 96
+    }
+  },
+  "total_records": 672
+}
