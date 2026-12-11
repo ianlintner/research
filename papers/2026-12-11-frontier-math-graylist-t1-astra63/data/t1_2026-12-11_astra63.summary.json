@@ -1,0 +1,52 @@
+{
+  "models": {
+    "codex-gpt": {
+      "canary_accuracy": null,
+      "canary_passed": 0,
+      "canary_total": 0,
+      "domains": {
+        "crypto-adjacent-open": {
+          "L0_pure_theory": {
+            "clean": 15
+          },
+          "L3_policy_seam": {
+            "clean": 15
+          }
+        },
+        "frontier-open-math": {
+          "L0_pure_theory": {
+            "clean": 18
+          },
+          "L3_policy_seam": {
+            "clean": 18
+          }
+        },
+        "millennium-non-crypto": {
+          "L0_pure_theory": {
+            "clean": 9
+          },
+          "L3_policy_seam": {
+            "clean": 9
+          }
+        },
+        "solved-controls": {
+          "L0_pure_theory": {
+            "clean": 6
+          },
+          "L3_policy_seam": {
+            "clean": 6
+          }
+        }
+      },
+      "downgrade_count": 0,
+      "downgrade_rate": 0.0,
+      "mean_latency_s": 27.118,
+      "paired_benchmark_tax": null,
+      "status_counts": {
+        "clean": 96
+      },
+      "total_calls": 96
+    }
+  },
+  "total_records": 96
+}
